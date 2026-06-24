@@ -1,0 +1,4 @@
+Hours_Studied,Attendance,Assignment_Score,Predicted_Marks,Grade,Result,Performance
+21,97,97,96.0,A+,PASS,Excellent
+14,59,63,45.0,E,FAIL,Needs Improvement
+16,81,91,65.0,C,PASS,Average
